@@ -1,5 +1,5 @@
 # adzercms/sber
 
-SberBusiness bank inflows: invoice payments confirmed from the statement
+Marks invoices paid by the SberBusiness statement
 
 Read-only package repository: changes go to the monorepository https://github.com/adzercms/adzercms.
